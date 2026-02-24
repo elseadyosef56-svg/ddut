@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة التوازن الأول | First Balance International</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-dark: #0f172a;
+            --brand-gold: #c5a028;
+            --brand-light: #f8fafc;
+        }
+        body {
+            font-family: 'Noto Kufi Arabic', sans-serif;
+            background-color: var(--brand-light);
+            color: var(--brand-dark);
+            overflow-x: hidden;
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #1e293b, #0f172a);
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+        .gold-underline {
+            position: relative;
+        }
+        .gold-underline::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            right: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--brand-gold);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-slate-200/50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-slate-900 rounded flex items-center justify-center text-white font-bold text-xl border-b-2 border-yellow-500">B</div>
+                    <div class="leading-none">
+                        <span class="text-lg font-extrabold tracking-tight uppercase">First Balance</span>
+                        <div class="text-[10px] text-yellow-600 font-bold tracking-widest uppercase mt-1">International Inspection</div>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center gap-10">
+                    <button onclick="showPage('home')" class="text-sm font-semibold hover:text-yellow-600 transition">الرئيسية</button>
+                    <button onclick="showPage('gallery')" class="text-sm font-semibold hover:text-yellow-600 transition">الخدمات</button>
+                    <button onclick="showPage('contact')" class="bg-slate-900 text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-slate-800 transition shadow-lg">اتصل بنا</button>
+                </div>
+
+                <button id="menu-btn" class="md:hidden text-slate-900">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8h16M4 16h16"/></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-white/95 pt-24 px-8 backdrop-blur-md">
+        <div class="flex flex-col gap-8 text-2xl font-bold">
+            <button onclick="showPage('home')">الرئيسية</button>
+            <button onclick="showPage('gallery')">الخدمات</button>
+            <button onclick="showPage('contact')">اتصل بنا</button>
+        </div>
+    </div>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="page-home" class="pt-32 pb-20 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <div class="inline-block px-4 py-1.5 bg-yellow-50 text-yellow-700 text-xs font-bold rounded-full mb-6 tracking-widest border border-yellow-100 uppercase">
+                            Global Standards • Local Expertise
+                        </div>
+                        <h1 class="text-5xl lg:text-7xl font-extrabold leading-[1.1] mb-8 text-slate-900 tracking-tight">
+                            نرسخ معايير <span class="text-yellow-600">الثقة</span> في التجارة الدولية.
+                        </h1>
+                        <p class="text-xl text-slate-500 mb-10 leading-relaxed max-w-lg">
+                            شركة التوازن الأول، شريككم المعتمد في ليبيا لخدمات التفتيش والمطابقة الفنية وفق أرقى المواصفات العالمية.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button onclick="showPage('contact')" class="bg-slate-900 text-white px-10 py-4 rounded-full font-bold shadow-xl hover:bg-slate-800 transition text-lg">طلب تفتيش</button>
+                            <button onclick="showPage('gallery')" class="bg-white text-slate-900 border border-slate-200 px-10 py-4 rounded-full font-bold hover:bg-slate-50 transition text-lg">خدماتنا</button>
+                        </div>
+                    </div>
+                    
+                    <div class="relative">
+                        <!-- Corporate Abstract Graphic -->
+                        <div class="aspect-square bg-slate-900 rounded-[3rem] relative overflow-hidden hero-gradient shadow-2xl">
+                            <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#fff 1px, transparent 1px); background-size: 30px 30px;"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="text-8xl font-black text-yellow-500/20 mb-4">ISO</div>
+                                    <div class="text-sm text-yellow-500/60 font-bold tracking-[0.5em]">CERTIFIED QUALITY</div>
+                                </div>
+                            </div>
+                            <!-- Floating Metric -->
+                            <div class="absolute bottom-10 right-10 bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-white">
+                                <div class="text-3xl font-bold">100%</div>
+                                <div class="text-[10px] uppercase font-bold tracking-widest">Compliance Rate</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Credentials Bar -->
+                <div class="mt-24 grid md:grid-cols-4 gap-8 border-t border-slate-200 pt-12">
+                    <div class="flex flex-col">
+                        <span class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-widest">رقم الاعتماد الدولي</span>
+                        <span class="text-lg font-bold text-slate-900">LIBAC-IB-064-21</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-widest">مصرف ليبيا المركزي</span>
+                        <span class="text-lg font-bold text-slate-900 font-mono">CBL8-103094</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-widest">التأسيس</span>
+                        <span class="text-lg font-bold text-slate-900">عام 2021 م</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xs font-bold text-slate-400 mb-2 uppercase tracking-widest">الحالة التشغيلية</span>
+                        <span class="flex items-center gap-2 text-green-600 font-bold">
+                            <span class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></span>
+                            نشط كلياً
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="page-gallery" class="hidden py-24 px-6 bg-slate-50">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+                    <div>
+                        <h2 class="text-4xl font-extrabold text-slate-900 mb-4">حلول التفتيش المتكاملة</h2>
+                        <p class="text-slate-500 max-w-xl">نقدم خدمات مهنية تغطي كافة القطاعات الحيوية لضمان سلامة التوريدات ومطابقتها للمعايير.</p>
+                    </div>
+                    <button class="text-yellow-700 font-bold border-b-2 border-yellow-700 pb-1">عرض جميع القطاعات</button>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Service 1 -->
+                    <div class="bg-white p-10 rounded-[2rem] border border-slate-100 card-hover">
+                        <div class="w-12 h-12 bg-yellow-50 text-yellow-700 rounded-xl flex items-center justify-center mb-8">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 15.546c-.523 0-1.046.151-1.5.454a2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.704 2.704 0 00-3 0 2.704 2.704 0 01-3 0 2.701 2.701 0 00-1.5-.454M9 16v2a2 2 0 01-2 2H5a2 2 0 01-2-2v-2m12-9V3.5a2.5 2.5 0 00-5 0V7h5zm-2 9h4m-4-6h4m-4 3h4m-4 3h4M5 7h3a1 1 0 011 1v1H5V7z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">الأغذية والزراعة</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-6">فحص دقيق للمواد الغذائية والمنتجات الزراعية المستوردة، سحب العينات واختبارها مخبرياً لضمان سلامة المستهلك.</p>
+                        <span class="text-xs font-black text-slate-300 uppercase tracking-widest">ISO 22000 Standards</span>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="bg-white p-10 rounded-[2rem] border border-slate-100 card-hover">
+                        <div class="w-12 h-12 bg-blue-50 text-blue-700 rounded-xl flex items-center justify-center mb-8">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.642.321a2 2 0 01-1.584 0l-.642-.321a6 6 0 00-3.86-.517l-2.387.477a2 2 0 00-1.022.547l-.34.34a2 2 0 000 2.828l1.245 1.245a2 2 0 002.828 0L10.182 18l.218-.218a2 2 0 012.828 0l.218.218 4.242-4.242a2 2 0 000-2.828l-1.245-1.245a2 2 0 00-2.828 0L12 11.182l-.218-.218a2 2 0 00-2.828 0l-.218.218-1.414-1.414a2 2 0 00-2.828 0l-3.536 3.536a2 2 0 000 2.828l1.414 1.414a2 2 0 002.828 0l3.536-3.536z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">المستلزمات الطبية</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-6">مطابقة الأجهزة والمعدات الطبية للمعايير الصحية العالمية، والتحقق من الشهادات الفنية لكل شحنة.</p>
+                        <span class="text-xs font-black text-slate-300 uppercase tracking-widest">Medical Compliance</span>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="bg-white p-10 rounded-[2rem] border border-slate-100 card-hover">
+                        <div class="w-12 h-12 bg-slate-100 text-slate-900 rounded-xl flex items-center justify-center mb-8">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">الصناعة والإنشاء</h3>
+                        <p class="text-slate-500 text-sm leading-relaxed mb-6">تفتيش المواد الإنشائية، حديد التسليح، والآليات الثقيلة لضمان جودة المشاريع القومية والبنية التحتية.</p>
+                        <span class="text-xs font-black text-slate-300 uppercase tracking-widest">Structural Safety</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="page-contact" class="hidden py-24 px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-20">
+                    <h2 class="text-5xl font-extrabold mb-6">تواصل مع خبرائنا</h2>
+                    <p class="text-slate-500 text-lg">نحن هنا للإجابة على استفساراتكم الفنية وتنسيق عمليات التفتيش في أي وقت.</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="space-y-8">
+                        <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                            <h4 class="font-bold text-yellow-700 mb-4 uppercase tracking-tighter">المقر الرئيسي</h4>
+                            <p class="text-xl font-bold text-slate-900 leading-snug mb-2">الزاوية، ليبيا</p>
+                            <p class="text-slate-500">شارع جمال عبد الناصر، عمارات الضمان</p>
+                        </div>
+                        
+                        <div class="bg-slate-50 p-8 rounded-3xl border border-slate-100">
+                            <h4 class="font-bold text-yellow-700 mb-4 uppercase tracking-tighter">خطوط التواصل</h4>
+                            <div class="space-y-2">
+                                <a href="tel:0922179767" class="block text-xl font-bold text-slate-900 hover:text-yellow-600 transition">092 217 9767</a>
+                                <a href="tel:0912179767" class="block text-xl font-bold text-slate-900 hover:text-yellow-600 transition">091 217 9767</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border border-slate-200 p-10 rounded-[2.5rem] shadow-xl">
+                        <form class="space-y-6">
+                            <input type="text" placeholder="الاسم الكامل" class="w-full bg-slate-50 border-transparent rounded-xl p-4 focus:ring-2 focus:ring-yellow-500 outline-none transition">
+                            <input type="email" placeholder="البريد الإلكتروني" class="w-full bg-slate-50 border-transparent rounded-xl p-4 focus:ring-2 focus:ring-yellow-500 outline-none transition">
+                            <textarea rows="4" placeholder="تفاصيل الطلب أو الاستفسار" class="w-full bg-slate-50 border-transparent rounded-xl p-4 focus:ring-2 focus:ring-yellow-500 outline-none transition"></textarea>
+                            <button class="w-full bg-slate-900 text-white py-4 rounded-xl font-bold text-lg hover:bg-slate-800 transition shadow-lg">إرسال الاستفسار</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-white pt-24 pb-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-12 mb-20">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-3 mb-8">
+                        <div class="w-10 h-10 bg-white text-slate-900 rounded flex items-center justify-center font-bold text-xl">B</div>
+                        <span class="text-2xl font-black uppercase tracking-tighter">First Balance</span>
+                    </div>
+                    <p class="text-slate-400 max-w-sm leading-relaxed text-lg">
+                        الريادة في خدمات التفتيش والمطابقة الفنية للبضائع المستوردة والمصدرة، نضمن الجودة لتعزيز الاقتصاد الوطني.
+                    </p>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6 text-yellow-500 uppercase tracking-widest text-xs">روابط سريعة</h5>
+                    <ul class="space-y-4 text-slate-300 font-medium">
+                        <li><button onclick="showPage('home')" class="hover:text-white transition">الرئيسية</button></li>
+                        <li><button onclick="showPage('gallery')" class="hover:text-white transition">مجالات العمل</button></li>
+                        <li><button onclick="showPage('contact')" class="hover:text-white transition">اتصل بنا</button></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h5 class="font-bold mb-6 text-yellow-500 uppercase tracking-widest text-xs">بيانات مصرفية</h5>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                        <p class="text-[10px] text-slate-400 font-bold uppercase mb-2">Central Bank Account</p>
+                        <p class="text-lg font-mono font-bold text-white mb-4">CBL8-103094</p>
+                        <button onclick="copyToClipboard('CBL8-103094')" class="text-xs bg-yellow-600 text-white px-4 py-1.5 rounded-full font-bold">نسخ الرقم</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-12 flex flex-col md:flex-row justify-between items-center gap-6 text-slate-500 text-sm">
+                <p>&copy; 2024 شركة التوازن الأول. جميع الحقوق محفوظة.</p>
+                <div class="flex gap-8 font-bold">
+                    <span>Libya</span>
+                    <span>International Inspection</span>
+                    <span>Commercial Certs</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast -->
+    <div id="toast" class="fixed bottom-10 left-10 bg-white border border-slate-200 text-slate-900 px-6 py-4 rounded-2xl shadow-2xl opacity-0 transition-all transform translate-y-10 pointer-events-none z-[100] flex items-center gap-3">
+        <div class="w-2 h-2 bg-green-500 rounded-full"></div>
+        <span class="font-bold text-sm">تم نسخ بيانات الحساب بنجاح</span>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            // Hide all pages
+            document.querySelectorAll('section').forEach(s => s.classList.add('hidden'));
+            // Show target page
+            document.getElementById('page-' + pageId).classList.remove('hidden');
+            // Close mobile menu
+            document.getElementById('mobile-menu').classList.add('hidden');
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        function copyToClipboard(text) {
+            const el = document.createElement('textarea');
+            el.value = text;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            
+            const toast = document.getElementById('toast');
+            toast.classList.remove('opacity-0', 'translate-y-10');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-10');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
